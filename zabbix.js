@@ -340,7 +340,7 @@ module.exports = function (parent) {
           <div data-view="install">
             <div class="zabbix-content">
               <section class="zabbix-card">
-                <p><label>Сервер Zabbix<input name="server" value="zabbix.example.com" required></label></p>
+                <p><label>Сервер Zabbix<input name="server" value="" placeholder="zabbix.example.com" required></label></p>
                 <div class="zabbix-site-row">
                   <label>Название точки (латиница, цифры, _ или -)<input name="site" required pattern="[A-Za-z0-9_-]{1,64}"></label>
                   <button type="button" id="zabbix-site-name" title="Взять имя компьютера из карточки">Имя ПК</button>

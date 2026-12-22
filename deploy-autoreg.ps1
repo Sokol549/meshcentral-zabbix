@@ -1,6 +1,6 @@
 #Requires -RunAsAdministrator
 [CmdletBinding()]
-param([string]$Server = 'zabbix.example.com', [string]$Hostname = $env:COMPUTERNAME, [string]$Site, [string]$RegistrationKey, [ValidateSet('cash','occasional')][string]$Mode = 'occasional', [bool]$ResticMonitoring = $false)
+param([string]$Server, [string]$Hostname = $env:COMPUTERNAME, [string]$Site, [string]$RegistrationKey, [ValidateSet('cash','occasional')][string]$Mode = 'occasional', [bool]$ResticMonitoring = $false)
 $ErrorActionPreference = 'Stop'
 if (-not $Site) { $Site = Read-Host 'Enter pharmacy name or number (Latin letters, digits, dash or underscore)' }
 $Site = $Site.Trim()
